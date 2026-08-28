@@ -1,0 +1,8 @@
+{
+  "name": "Remix AgriConnect",
+  "description": "Farmer Sell \u0026 Market Intelligence Portal for Maharashtra farmers and FPOs with AI price forecasts, buyer bids, escrow, and logistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
